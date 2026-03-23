@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiragana & Katakana - NihongoHub</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">← Kembali</a>
+        <ul class="nav-links">
+            <li><button class="theme-btn" id="theme-toggle">Tema: Terang</button></li>
+        </ul>
+    </nav>
+
+    <div class="container" style="padding-top: 2rem;">
+        <div class="header-section">
+            <h1>Pengenalan Huruf</h1>
+            <div class="toggle-container">
+                <span id="label-hiragana" style="color: var(--accent-color);">Hiragana</span>
+                <label class="switch">
+                    <input type="checkbox" id="kana-toggle">
+                    <span class="slider"></span>
+                </label>
+                <span id="label-katakana" style="opacity: 0.5;">Katakana</span>
+            </div>
+        </div>
+
+        <div class="content-wrapper">
+            <div id="grid-hiragana" class="kana-grid"></div>
+            <div id="grid-katakana" class="kana-grid hidden"></div>
+
+            <div class="detail-panel">
+                <h2 id="detail-char" style="font-size: 3rem; margin-bottom: 0;">あ</h2>
+                <p id="detail-romaji" style="font-size: 1.2rem; margin-bottom: 1.5rem; opacity: 0.8;">a</p>
+        
+                <div class="gif-placeholder" id="gif-container">
+                    <img id="gif-image" src="" alt="Animasi Kana" style="display: none; width: 100%; height: 100%; border-radius: 8px;">
+                    <span id="gif-text">[Taruh Animasi<br>GIF/SVG di sini]</span>
+                </div>
+        
+                <div class="word-example">
+                    <h4>Contoh Kata:</h4>
+                    <div id="detail-word-jp" class="word-jp">あか</div>
+                    <div id="detail-word-meaning" class="word-meaning">Aka - Merah</div>
+                </div>
+            </div>
+
+
+            <!-- game in -->
+
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="quiz.html" class="kana-btn" style="display: inline-block; background-color: var(--accent-color); color: white; text-decoration: none; padding: 1rem 2rem; font-size: 1.2rem;">🎮 Mulai Kuis Kana</a>
+            </div>
+
+            <!-- game out -->
+
+
+        </div>
+    </div>
+    <!-- <script src="quiz1.js"></script> -->
+    <script src="dtbKtknHrgn.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

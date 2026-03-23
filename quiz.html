@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Kana - NihongoHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="menu1.html" class="logo">← Kembali ke Materi</a>
+        <ul class="nav-links">
+            <li><button class="theme-btn" id="theme-toggle">Tema: Terang</button></li>
+        </ul>
+    </nav>
+
+    <div class="container" style="padding-top: 2rem;">
+        <div id="game-setup" class="card" style="text-align: center; max-width: 600px; margin: 0 auto;">
+            <h2>Uji Kemampuanmu!</h2>
+            <p style="margin-bottom: 1.5rem;">Pilih jumlah soal dan jenis huruf yang ingin diuji.</p>
+            
+            <div style="margin-bottom: 1.5rem;">
+                <label for="question-count" style="font-weight: bold; display: block; margin-bottom: 0.5rem;">Jumlah Soal (Max 46):</label>
+                <input type="number" id="question-count" value="10" min="1" max="46" 
+                       style="padding: 0.5rem; width: 100px; font-size: 1.2rem; text-align: center; border-radius: 5px; border: 2px solid var(--border-color); background: var(--bg-color); color: var(--text-color);">
+            </div>
+            
+            <div style="display: flex; gap: 10px; justify-content: center;">
+                <button onclick="startGame('hiragana')" class="kana-btn" style="width: auto; padding: 0.8rem 1.5rem;">Kuis Hiragana</button>
+                <button onclick="startGame('katakana')" class="kana-btn" style="width: auto; padding: 0.8rem 1.5rem;">Kuis Katakana</button>
+            </div>
+        </div>
+
+        <div id="game-area" class="card hidden" style="text-align: center; max-width: 600px; margin: 0 auto;">
+            <h3 id="question-counter" style="opacity: 0.7;">Soal 1 / 10</h3>
+            <div id="question-char" style="font-size: 8rem; margin: 2rem 0; color: var(--accent-color); font-weight: bold;">あ</div>
+            
+            <div id="answer-buttons" style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                </div>
+        </div>
+    </div>
+
+    <div id="result-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); align-items: center; justify-content: center; z-index: 9999;">
+        <div style="background: var(--card-bg); width: 40vw; min-width: 320px; padding: 2.5rem; border-radius: 12px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Hasil Kuis</h2>
+            
+            <div style="font-size: 1.5rem; margin-bottom: 1.5rem; text-align: left; max-width: 250px; margin: 0 auto 1.5rem auto;">
+                <p>✅ Benar : <span id="res-correct" style="font-weight: bold; color: #2a9d8f;">0</span></p>
+                <p>❌ Salah : <span id="res-wrong" style="font-weight: bold; color: #e63946;">0</span></p>
+            </div>
+            
+            <div style="background: var(--bg-color); padding: 1.5rem; border-radius: 8px; margin-bottom: 2rem;">
+                <p style="margin: 0; font-size: 1.2rem; opacity: 0.8;">Tingkat Akurasi</p>
+                <h1 id="res-rate" style="color: var(--accent-color); font-size: 4rem; margin: 0;">0%</h1>
+            </div>
+            
+            <button onclick="returnToMenu()" class="kana-btn" style="width: 100%; padding: 1rem; font-size: 1.2rem; background-color: var(--accent-color); color: white; border: none;">Main Lagi</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script> <script src="data.js"></script>   
+    <script src="quiz.js"></script>
+    <script src="dtbKtknHrgn.js"></script>
+</body>
+</html>

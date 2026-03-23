@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kosakata N5 - NihongoHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">← Kembali</a>
+        <ul class="nav-links">
+            <li><button class="theme-btn" id="theme-toggle">Tema: Terang</button></li>
+        </ul>
+    </nav>
+
+    <div class="container" style="padding-top: 2rem; text-align: center;">
+        <h1>Flashcard Kosakata</h1>
+        <p style="opacity: 0.8; margin-bottom: 1rem;">Klik kartu untuk melihat arti bahasa Indonesianya.</p>
+
+        <h3 id="card-counter" style="color: var(--accent-color);">1 / 10</h3>
+
+        <div class="flashcard-wrapper">
+            <div class="flashcard" id="flashcard" onclick="flipCard()">
+                <div class="card-front">
+                    <h1 id="fc-kana" style="font-size: 4rem; margin-bottom: 0.5rem; color: var(--accent-color);">いぬ</h1>
+                    <p id="fc-romaji" style="font-size: 1.5rem; opacity: 0.8;">inu</p>
+                </div>
+                <div class="card-back">
+                    <h2 id="fc-meaning" style="font-size: 2.5rem;">Anjing</h2>
+                </div>
+            </div>
+        </div>
+
+        <div style="display: flex; justify-content: center; gap: 15px; margin-top: 2rem;">
+            <button onclick="prevCard()" class="kana-btn" style="width: 100px;">&larr; Prev</button>
+            <button onclick="shuffleCards()" class="kana-btn" style="width: auto;">🔀 Acak</button>
+            <button onclick="nextCard()" class="kana-btn" style="width: 100px;">Next &rarr;</button>
+        </div>
+    </div>
+
+    <script src="dtbKtknHrgn.js"></script>
+    <script src="https://unpkg.com/wanakana"></script>
+    <script src="menu2.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
